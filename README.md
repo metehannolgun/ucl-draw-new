@@ -1,16 +1,17 @@
-# Kura Gecesi
+# UCL 2026/27 Tahmin Odası
 
-Galatasaray ve Eşşekbahçe için 2026/27 Şampiyonlar Ligi lig aşaması kura simülasyonu.
-
-## Çalıştırma
+Dört kişilik özel UCL tahmin uygulaması. Her üye Galatasaray ve “Eşşekbahçe” için 16 maçın puan tahminini bir kez gönderir; sonuçlar girildikçe sıralama otomatik hesaplanır.
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Vercel
+Supabase kurulumu: [docs/setup-supabase.md](docs/setup-supabase.md)
 
-Projeyi Vercel'e aktarın. Framework Preset otomatik olarak Vite seçilir; build komutu `npm run build`, çıktı klasörü `dist` olmalıdır.
+Kontrol:
 
-Bu bağımsız bir simülasyondur ve UEFA'nın resmî ürünü değildir.
+```bash
+npm test -- --run
+npm run build
+```

@@ -1,4 +1,4 @@
-const vectorLogoIds = new Set(['aek', 'lens', 'viking', 'sabah']);
+const vectorLogoIds = new Set(['aek', 'lens', 'viking', 'sabah', 'galatasaray']);
 
 export const pots = [
   [
@@ -45,7 +45,7 @@ export const featuredTeams = {
     country: 'TUR',
     pot: 3,
     theme: 'galatasaray',
-    logo: '/logos/galatasaray.png',
+    logo: '/logos/galatasaray.svg',
   },
   fenerbahce: {
     id: 'fenerbahce',
